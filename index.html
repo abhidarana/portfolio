@@ -12,7 +12,7 @@
     <link
         href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=JetBrains+Mono:wght@400;700&display=swap"
         rel="stylesheet">
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="style.css?v=white_theme_1">
     <!-- FontAwesome for Icons -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 </head>
@@ -38,7 +38,7 @@
     <header id="hero">
         <div class="container hero-content">
             <div class="profile-container">
-                <img src="photo.jpeg" alt="Abhinay Darana" class="profile-photo">
+                <img src="new-profile.jpg" alt="Abhinay Darana" class="profile-photo">
             </div>
             <p class="subtitle">Hello, I am</p>
             <h1>Abhinay Darana</h1>
@@ -46,8 +46,16 @@
             <p class="bio">
                 Seasoned Data Engineer with 4+ years of experience designing, developing, and managing scalable ETL
                 pipelines, data architectures, and data workflows using Python, SQL, and Java. Extensive expertise in
-                cloud platforms (AWS, Azure, GCP) and Big Data technologies. Skilled in data modeling, warehousing, and
-                machine learning workflows to build efficient, automated data solutions.
+                cloud platforms including AWS (S3, Lambda, Redshift, Glue), Azure (Data Factory, Synapse), and GCP
+                (BigQuery, Cloud Dataflow)
+                along with Big Data technologies like Hadoop, Spark, Kafka, Flink, and HBase. Skilled in data modeling,
+                data warehousing with Snowflake, Redshift, BigQuery, and NoSQL databases (MongoDB, Cassandra, Neo4j), as
+                well as machine learning workflows using PySpark, MLflow, and Kubeflow. Proficient in ETL orchestration
+                tools
+                (Airflow, Luigi, Apache NiFi) and CI/CD/DevOps technologies (Jenkins, Docker, Kubernetes, Terraform,
+                CloudFormation) to build efficient, scalable, and automated data solutions. Experienced in creating
+                interactive BI dashboards with Tableau, Power BI, and Looker, enabling actionable insights and
+                supporting data-driven decision-making.
             </p>
             <div class="hero-btns">
                 <a href="#contact" class="btn-primary">Get in Touch</a>
@@ -278,7 +286,7 @@
 
         <section id="skills" class="fade-in">
             <div class="container">
-                <h2 class="section-title">Skills</h2>
+                <h2 class="section-title">Relevant Skills</h2>
                 <div class="skills-grid">
                     <div class="card skill-card">
                         <h3><i class="fas fa-code"></i> Programming & Scripting</h3>
@@ -294,18 +302,7 @@
                     </div>
 
                     <div class="card skill-card">
-                        <h3><i class="fas fa-cloud"></i> Cloud Platforms</h3>
-                        <div class="tags">
-                            <span>AWS (S3, Lambda, Redshift, Glue, EMR, Athena, DynamoDB, Kinesis,
-                                CloudFormation)</span>
-                            <span>Azure (Data Factory, Synapse, Storage, Databricks, Cosmos DB, Logic Apps,
-                                Functions)</span>
-                            <span>GCP (BigQuery, Dataflow, Pub/Sub, Cloud Storage, Composer, Functions)</span>
-                        </div>
-                    </div>
-
-                    <div class="card skill-card">
-                        <h3><i class="fas fa-server"></i> Big Data & Streaming</h3>
+                        <h3><i class="fas fa-server"></i> Big Data Technologies</h3>
                         <div class="tags">
                             <span>Hadoop</span>
                             <span>Apache Spark</span>
@@ -316,43 +313,71 @@
                             <span>Flink</span>
                             <span>Impala</span>
                             <span>HBase</span>
-                            <span>Apache Kafka</span>
+                            <span>Cassandra</span>
                             <span>Kafka Streams</span>
                             <span>Apache Flume</span>
                             <span>Zookeeper</span>
-                            <span>Spark Streaming</span>
-                            <span>AWS Kinesis</span>
-                            <span>Azure Event Hubs</span>
-                            <span>Google Pub/Sub</span>
                         </div>
                     </div>
 
                     <div class="card skill-card">
-                        <h3><i class="fas fa-project-diagram"></i> ETL & Orchestration</h3>
+                        <h3><i class="fas fa-random"></i> ETL / ELT Tools</h3>
                         <div class="tags">
-                            <span>Apache Airflow</span>
-                            <span>Luigi</span>
-                            <span>Apache NiFi</span>
                             <span>Informatica</span>
                             <span>Talend</span>
+                            <span>Apache NiFi</span>
                             <span>SSIS</span>
                             <span>AWS Glue</span>
                             <span>Azure Data Factory</span>
                             <span>GCP Data Fusion</span>
+                            <span>Luigi</span>
+                            <span>Airflow</span>
                             <span>AWS Step Functions</span>
                             <span>Azure Logic Apps</span>
                         </div>
                     </div>
 
                     <div class="card skill-card">
-                        <h3><i class="fas fa-database"></i> Warehousing & Databases</h3>
+                        <h3><i class="fas fa-database"></i> Data Warehousing</h3>
                         <div class="tags">
                             <span>Snowflake</span>
                             <span>Redshift</span>
-                            <span>Azure Synapse</span>
+                            <span>Azure Synapse Analytics</span>
                             <span>BigQuery</span>
                             <span>Teradata</span>
                             <span>Vertica</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <h3><i class="fas fa-network-wired"></i> Data Integration & Orchestration</h3>
+                        <div class="tags">
+                            <span>Apache Airflow</span>
+                            <span>Luigi</span>
+                            <span>AWS Step Functions</span>
+                            <span>Azure Logic Apps</span>
+                            <span>GCP Data Fusion</span>
+                            <span>Apache NiFi</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <h3><i class="fas fa-stream"></i> Streaming & Real-Time Processing</h3>
+                        <div class="tags">
+                            <span>Apache Kafka</span>
+                            <span>AWS Kinesis</span>
+                            <span>Azure Event Hubs</span>
+                            <span>Google Pub/Sub</span>
+                            <span>Spark Streaming</span>
+                            <span>Flink</span>
+                            <span>Kafka Streams</span>
+                            <span>AWS Lambda (serverless)</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <h3><i class="fas fa-hdd"></i> Database Systems</h3>
+                        <div class="tags">
                             <span>PostgreSQL</span>
                             <span>MySQL</span>
                             <span>Oracle</span>
@@ -361,12 +386,40 @@
                             <span>Cassandra</span>
                             <span>DynamoDB</span>
                             <span>Cosmos DB</span>
+                            <span>HBase</span>
                             <span>Neo4j</span>
                         </div>
                     </div>
 
                     <div class="card skill-card">
-                        <h3><i class="fas fa-brain"></i> Machine Learning</h3>
+                        <h3><i class="fas fa-chart-pie"></i> Business Intelligence (BI) Tools</h3>
+                        <div class="tags">
+                            <span>Tableau</span>
+                            <span>Power BI</span>
+                            <span>Looker</span>
+                            <span>AWS QuickSight</span>
+                            <span>Google Data Studio</span>
+                            <span>QlikView</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <h3><i class="fas fa-tools"></i> DevOps & CI/CD</h3>
+                        <div class="tags">
+                            <span>Jenkins</span>
+                            <span>GitLab CI/CD</span>
+                            <span>Azure DevOps</span>
+                            <span>AWS CodePipeline</span>
+                            <span>Docker</span>
+                            <span>Kubernetes</span>
+                            <span>Terraform</span>
+                            <span>CloudFormation</span>
+                            <span>Ansible</span>
+                        </div>
+                    </div>
+
+                    <div class="card skill-card">
+                        <h3><i class="fas fa-brain"></i> Machine Learning Integration</h3>
                         <div class="tags">
                             <span>AWS SageMaker</span>
                             <span>Azure ML</span>
@@ -378,32 +431,23 @@
                     </div>
 
                     <div class="card skill-card">
-                        <h3><i class="fas fa-cogs"></i> DevOps & CI/CD</h3>
+                        <h3><i class="fas fa-code-branch"></i> Version Control & Collaboration</h3>
                         <div class="tags">
-                            <span>Jenkins</span>
-                            <span>GitLab CI/CD</span>
-                            <span>Azure DevOps</span>
-                            <span>AWS CodePipeline</span>
-                            <span>Docker</span>
-                            <span>Kubernetes</span>
-                            <span>Terraform</span>
-                            <span>CloudFormation</span>
-                            <span>Ansible</span>
                             <span>Git</span>
                             <span>GitHub</span>
+                            <span>GitLab</span>
                             <span>Bitbucket</span>
                         </div>
                     </div>
 
                     <div class="card skill-card">
-                        <h3><i class="fas fa-chart-pie"></i> BI & Visualization</h3>
+                        <h3><i class="fas fa-cloud"></i> Cloud Platforms</h3>
                         <div class="tags">
-                            <span>Tableau</span>
-                            <span>Power BI</span>
-                            <span>Looker</span>
-                            <span>AWS QuickSight</span>
-                            <span>Google Data Studio</span>
-                            <span>QlikView</span>
+                            <span>AWS: Redshift, S3, Glue, Lambda, EMR, Athena, DynamoDB, Kinesis, CloudFormation</span>
+                            <span>Azure: Data Factory, Synapse Analytics, Storage, Databricks, Cosmos DB, Logic Apps,
+                                Azure Functions</span>
+                            <span>GCP: BigQuery, Dataflow, Pub/Sub, Cloud Storage, Cloud Composer, Cloud
+                                Functions</span>
                         </div>
                     </div>
                 </div>
